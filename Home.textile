@@ -10,7 +10,7 @@ The "original version":http://code.google.com/p/htmlcompressor of HTMLCompressor
 
 A sample of using the Ant task can be found in the build.xml file:
 
-    <target name="test" depends="build.jar">
+<pre> <target name="test" depends="build.jar">
        <path id="compressor-classpath">
             <pathelement location="${lib.dir}/yuicompressor-2.4.3.jar"/>
             <pathelement location="${build.dir}/jspcompressor-0.1.jar"/>
@@ -22,7 +22,7 @@ A sample of using the Ant task can be found in the build.xml file:
             <fileset dir="testsrc" includes="**/*.jsp"/>
         </jspcompressor>
     </target> 
-
+</pre>    
 The lib directory for this package actually includes all of the jar files necessary to build and run.  These should be added to the classpath as part of your task.   The ${build.dir} directory contains the final build product of the ant task and compressor and is added as well.
 
 The <taskdef> task is used to let Ant know that you have a new task to add, where it is (classpathref) and the class name that implements the task.
