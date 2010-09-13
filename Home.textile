@@ -32,6 +32,7 @@ The code for the task can be found in the src/com/googlecode/jspcompressor/ant/t
 Currently the attributes exposed for the task are:
 
 |*Attribute*| *Value*| *Description*|
+|enable|true or false|Whether the task actually does anything or not.  If its false, its basically a no-op.  If its true, compression will be performed|
 | destdir|file path| Path to deposit newly processed files|
 | compressjs| true or false| If true, turns on YUI compression for inline Javascript |
 | removecomments| true or false |Tells the compressor to remove html comments|
