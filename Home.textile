@@ -6,6 +6,8 @@ Removing these extra lines in these files reduces the number of bytes that needs
 
 The "original version":http://code.google.com/p/htmlcompressor of HTMLCompressor was written by Sergiy Kovalchuk and can be found on Google code.  Special thanks to Sergiy for releasing this under the Apache license and giving me a foundation to solve my problem without re-inventing the wheel.
 
+View the current [[Change Log]].
+
 *Ant Task Usage*
 
 A sample of using the Ant task can be found in the build.xml file:
@@ -68,5 +70,3 @@ You may get warnings about certain Ant related classes not being available. Set 
 The code for this has dramatically changed from the original.   To minimize confusion, the project and its related classes will now be called jspcompressor rather than HTMLCompressor.   While the name has changed and the functionality has been enhanced, it should still work on plain ol' html files as well as ASP and JSP files.
 
 If you find any issues while using this application feel free to submit them on the "issues tracker":http://github.com/rbieber/jspcompressor/issues.
-
-[ChangeLog]
