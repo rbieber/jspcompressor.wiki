@@ -1,2 +1,3 @@
-*Version 0.1* - Initial JSP page support and renaming of library and classes to JspCompressor.
-*Version 0.1.1* - Updated Velocity tags, custom tag library, and command line utility with new options specific to JSP files.
+|*Version*|*Description*|
+|*0.1*|Initial JSP page support and renaming of library and classes to JspCompressor.|
+|*0.1.1*|Updated Velocity tags, custom tag library, and command line utility with new options specific to JSP files.|
