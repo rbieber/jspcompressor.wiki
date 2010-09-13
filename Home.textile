@@ -46,7 +46,7 @@ Finally, the task takes one or more filesets that specify the files to work on. 
 
 *A Note on Javascript Compression*
 
-Some java applications render javascript based on the state of the Java application serving the page and therefore have JSP (like <logic:present>) custom tags included in them.   These cause the YUI compressor to fail due to invalid syntax in Javascript.  Remember,  YUI actually parses the javascript - so it has to be syntactically correct.   I've tried to handle most of these conditions - but some conditions not present in the current codebase I am working with may fail.    *HTML parsing is hard with regular expressions*.
+Some java applications render javascript based on the state of the Java application serving the page and therefore have JSP (like <logic:present>) custom tags included in them.   These cause the YUI compressor to fail due to invalid syntax in Javascript.  Remember,  YUI actually parses the javascript - so it has to be syntactically correct.   I've tried to handle most of these conditions - but some conditions not present in the current codebase I am working with may fail.    "HTML parsing is hard with regular expressions":http://www.codinghorror.com/blog/archives/001311.html.
 
 Bottom line is, if you have syntactically incorrect Javascript, the YUICompressor parser will fail and the failing code will be used uncompressed.
 
