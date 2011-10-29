@@ -66,9 +66,10 @@ This will build and deposit the JavaDoc documentation in the doc/ directory.
 
 You may get warnings about certain Ant related classes not being available. Set the ant.dir property in the build.properties file to the location of ant.jar to fix these warnings
 
+*Submitting Issues*
+If you find any issues while using this application feel free to submit them on the "issues tracker":http://github.com/rbieber/jspcompressor/issues.   It would be really nice, however, if you have a problem and actually solve it and send me a pull request with your changes.    As I said earlier in this document, the tool fits my needs.   This itch is scratched.   This version of the tool came not from me complaining to the author, but by me contributing.   I expect the same from folks who file issues.
+
 *Final Note*
 The code for this has dramatically changed from the original.   To minimize confusion, the project and its related classes will now be called jspcompressor rather than HTMLCompressor.   While the name has changed and the functionality has been enhanced, it should still work on plain ol' html files as well as ASP and JSP files.
 
-*Submitting Issues*
-If you find any issues while using this application feel free to submit them on the "issues tracker":http://github.com/rbieber/jspcompressor/issues.   It would be really nice, however, if you have a problem and actually solve it and send me a pull request with your changes.    As I said earlier in this document, the tool fits my needs.   This itch is scratched.   Any enhancements or issues you have, I'd appreciate you working to solve them to make the project better.
 
